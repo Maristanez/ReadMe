@@ -1,18 +1,19 @@
 # 👋 Hi, I'm Maristanez
 
-> Full-Stack Developer · Builder · Hackathon Enthusiast
+> Technology Enthusiast · AI & Data Nerd · Builder at Heart
 
-I'm a passionate developer who loves building creative, practical, and impactful software. From AI-powered music tools to full-stack web apps, I'm always shipping something new. I enjoy working across the entire stack and exploring how technology can solve real problems.
+I'm a developer driven by a deep love for technology, artificial intelligence, and data. I believe the future is built by those who understand how to harness data and AI — and I'm here to build it. Whether it's training models, designing pipelines, or shipping full-stack applications, I'm always creating something meaningful.
 
 ---
 
 ## 🚀 About Me
 
-- 🎓 Currently sharpening my skills and building cool things
-- 💡 I enjoy participating in hackathons and rapid prototyping
-- 🎵 Interested in the intersection of **AI and creativity** (music, voice, media)
-- 🏗️ I like building full-stack applications from scratch — frontend, backend, and database
-- 🌱 Always learning, always iterating
+- 🤖 **AI Enthusiast** — Fascinated by machine learning, generative AI, and intelligent systems
+- 📊 **Data Enthusiast** — I love turning raw data into meaningful insights and pipelines
+- 🔨 **Builder** — I don't just learn technology, I build with it — from idea to deployed product
+- 💡 I thrive in hackathons, rapid prototyping, and high-pressure creative sprints
+- 🌐 I work across the full stack — frontend, backend, database, and beyond
+- 🌱 Constantly learning: new models, new tools, new paradigms
 
 ---
 
@@ -21,9 +22,16 @@ I'm a passionate developer who loves building creative, practical, and impactful
 ### 💻 Languages
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+### 🤖 AI & Data
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 
 ### ⚛️ Frontend
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
@@ -49,7 +57,7 @@ I'm a passionate developer who loves building creative, practical, and impactful
 ### 🎵 [MemoMuse](https://github.com/Maristanez/MemoMuse)
 > AI-powered voice-to-music demo generator
 
-Record a rough voice idea, pick a genre, and get a fully produced track with instrumentation and vocals — in seconds. Built at a hackathon, this project blends AI APIs with audio processing to turn raw creativity into produced music demos.
+Record a rough voice idea, pick a genre, and get a fully produced track with instrumentation and vocals — in seconds. This project blends generative AI with audio processing to turn raw creativity into music demos. A true showcase of what AI can unlock.
 
 - **Tech:** HTML, JavaScript, AI Audio APIs
 - ⭐ 2 stars · 🍴 1 fork
@@ -59,7 +67,7 @@ Record a rough voice idea, pick a genre, and get a fully produced track with ins
 ### 🔐 [EchoAccess](https://github.com/Maristanez/EchoAccess)
 > Voice-powered access control system
 
-A TypeScript-based project exploring voice authentication and access management. Built as a modern, secure solution leveraging audio identity.
+A TypeScript-based project exploring voice authentication and access management — leveraging audio as a data signal for identity and security.
 
 - **Tech:** TypeScript
 - ⭐ 2 stars
@@ -69,7 +77,7 @@ A TypeScript-based project exploring voice authentication and access management.
 ### 💸 [EasyBudget](https://github.com/Maristanez/EasyBudget)
 > Full-stack personal expense tracker
 
-A secure, full-stack web application that lets users track and categorize daily expenses. Features sign-up/log-in, add/edit/delete expenses, and summaries by category or date. Emphasizes usability, data security, and responsive design.
+A secure, full-stack web app to track and categorize daily expenses. Features auth, CRUD operations, and data summaries by category or date. Built with a data-first mindset — every dollar tracked, every insight surfaced.
 
 - **Tech:** React · Node.js · Express · MongoDB
 - 🌐 Full-stack MERN application
@@ -79,7 +87,7 @@ A secure, full-stack web application that lets users track and categorize daily 
 ### ⏱️ [Pomodoro App](https://github.com/Maristanez/Pomodoro-App)
 > Productivity timer built with JavaScript
 
-A clean and minimal Pomodoro technique timer to help you stay focused and manage your work sessions effectively.
+A clean Pomodoro timer app — because even builders need structured focus time.
 
 - **Tech:** JavaScript, HTML, CSS
 
@@ -88,7 +96,7 @@ A clean and minimal Pomodoro technique timer to help you stay focused and manage
 ### 🗄️ [DataBase 101 — YU Blueprint Workshop](https://github.com/Maristanez/DataBase-101---YU-Blueprint-Workshop)
 > Workshop content on database fundamentals
 
-Educational materials and exercises from the YU Blueprint Workshop, covering core database concepts.
+Educational materials from the YU Blueprint Workshop. Databases are the foundation of all data-driven systems — this is where it starts.
 
 - ⭐ 1 star
 
@@ -97,14 +105,14 @@ Educational materials and exercises from the YU Blueprint Workshop, covering cor
 ### 🤖 [CLAUDE-SKILLS-2026](https://github.com/Maristanez/CLAUDE-SKILLS-2026)
 > Exploring AI tooling and capabilities in 2026
 
-A sandbox for experimenting with AI-assisted development workflows and Claude's capabilities.
+A sandbox for experimenting with cutting-edge AI-assisted development workflows. Staying on the frontier of what AI can do for developers.
 
 ---
 
 ### 💻 [CTRL-HACK-DEL](https://github.com/Maristanez/CTRL-HACK-DEL---HACK)
 > Hackathon submission
 
-A project built during a hackathon sprint. Fast, focused, and built under pressure.
+Built fast, built under pressure, built to win. A hackathon sprint project that proves ideas move at the speed of execution.
 
 ---
 
@@ -119,10 +127,21 @@ A project built during a hackathon sprint. Fast, focused, and built under pressu
 
 ## 🏆 Highlights
 
-- 🥇 **Hackathon Participant** — Built MemoMuse & CTRL-HACK-DEL under hackathon conditions
-- 🎵 **AI + Music** — Passionate about generative audio and creative tech
-- 📚 **Workshop Contributor** — Shared database knowledge at YU Blueprint
-- 🔐 **Security-Minded** — Builds apps with authentication, authorization, and data security in mind
+- 🤖 **AI Builder** — Shipped AI-powered products using generative models and audio AI APIs
+- 📊 **Data Driven** — Passionate about databases, data pipelines, and extracting insights from data
+- 🔨 **Relentless Builder** — From hackathons to side projects, always building something
+- 🎓 **Workshop Educator** — Taught database fundamentals at YU Blueprint
+- 🔐 **Security-Minded** — Builds with authentication, authorization, and data integrity in mind
+
+---
+
+## 💭 My Beliefs
+
+> *"Data is the new oil — but only if you know how to refine it."*
+
+> *"AI doesn't replace builders. It gives builders superpowers."*
+
+> *"Ship it. Learn from it. Build the next version."*
 
 ---
 
@@ -133,5 +152,5 @@ A project built during a hackathon sprint. Fast, focused, and built under pressu
 ---
 
 <p align="center">
-  <i>"Build something every day. Ship it. Improve it."</i>
+  <i>Technology is not just what I use — it's how I think. 🚀</i>
 </p>
