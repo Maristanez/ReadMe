@@ -2,7 +2,7 @@
 
 > Technology Enthusiast · AI & Data Nerd · Builder at Heart
 
-I'm a developer driven by a deep love for technology, artificial intelligence, and data. I believe the future is built by those who understand how to harness data and AI — and I'm here to build it. Whether it's training models, designing pipelines, or shipping full-stack applications, I'm always creating something meaningful.
+I'm a developer driven by a deep love for technology, artificial intelligence, and data. I believe the future is built by those who understand how to harness data and AI, and I'm here to build it. Whether it's training models, designing pipelines, or shipping full-stack applications, I'm always creating something meaningful.
 
 ---
 
